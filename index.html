@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Digital Identity</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a href="#home" class="logo">MY<span>WORLD</span></a>
+
+        <nav id="navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="menu-btn" id="menuBtn">
+            ☰
+        </button>
+
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <p class="welcome">WELCOME TO MY DIGITAL WORLD</p>
+
+            <h1>
+                Hello, I'm a
+                <span>Future Developer.</span>
+            </h1>
+
+            <p class="description">
+                I'm learning technology, creating websites
+                and building a better future every day.
+            </p>
+
+            <a href="#about" class="primary-btn">
+                Explore My Website
+            </a>
+
+        </section>
+
+        <section class="section" id="about">
+
+            <h2>About Me</h2>
+
+            <p>
+                Hello! I am a technology enthusiast.
+                I enjoy learning HTML, CSS and JavaScript.
+                My goal is to become a skilled developer.
+            </p>
+
+        </section>
+
+        <section class="section" id="skills">
+
+            <h2>My Skills</h2>
+
+            <div class="card-container">
+
+                <div class="card">
+                    <h3>HTML</h3>
+                    <p>Learning website structure.</p>
+                </div>
+
+                <div class="card">
+                    <h3>CSS</h3>
+                    <p>Learning website design.</p>
+                </div>
+
+                <div class="card">
+                    <h3>JavaScript</h3>
+                    <p>Learning website functionality.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="section" id="projects">
+
+            <h2>My Projects</h2>
+
+            <div class="card-container">
+
+                <div class="card">
+                    <h3>Personal Website</h3>
+                    <p>My first website project.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Expense Tracker</h3>
+                    <p>My future finance project.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="section" id="contact">
+
+            <h2>Contact Me</h2>
+
+            <form id="contactForm">
+
+                <input type="text"
+                       id="name"
+                       placeholder="Your Name"
+                       required>
+
+                <input type="email"
+                       id="email"
+                       placeholder="Your Email"
+                       required>
+
+                <textarea id="message"
+                          placeholder="Your Message"
+                          required></textarea>
+
+                <button type="submit" class="primary-btn">
+                    Send Message
+                </button>
+
+            </form>
+
+            <p id="formResult"></p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 My Digital Identity. Created by Me.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
